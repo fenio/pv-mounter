@@ -19,13 +19,13 @@ import (
 
 const (
 	// ImageVersion specifies the container image version for volume-exposer
-	ImageVersion = "78849df5c4"
+	ImageVersion = "ce3e153f5b"
 
 	// Image is the default container image
 	Image = "bfenski/volume-exposer:" + ImageVersion
 
 	// NFSImageVersion specifies the container image version for nfs-ganesha
-	NFSImageVersion = "78849df5c4"
+	NFSImageVersion = "ce3e153f5b"
 
 	// NFSImage is the default NFS container image
 	NFSImage = "bfenski/nfs-ganesha:" + NFSImageVersion
